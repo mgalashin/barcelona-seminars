@@ -1,6 +1,6 @@
 {
  "meta": {
-  "collected_at": "2026-12-15T00:02+01:00",
+  "collected_at": "2026-12-16T02:25+01:00",
   "window": [
    "2026-09-01",
    "2027-07-31"
@@ -13,7 +13,7 @@
     "url": "https://events.bse.eu/all",
     "count": 197,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "UPF Economics and Business, CREI, UAB economics (Bellaterra series, MicroLab), IAE-CSIC and school-wide lectures."
@@ -36,7 +36,7 @@
     "url": "https://blog.iese.edu/financeseminars/seminars/",
     "count": 3,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": "ACADEMIC YEAR 2026-2027",
     "about": "Economics and finance seminars. Speakers and dates only, no paper titles."
@@ -47,7 +47,7 @@
     "url": "https://www.esade.edu/faculty-research/en/group-research-economics-finance/events",
     "count": 0,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": "2025-12-03",
     "about": "Seminars of Esade's Group for Research in Economics and Finance."
@@ -56,9 +56,9 @@
     "key": "IEB",
     "name": "IEB events",
     "url": "https://ieb.ub.edu/en/events/",
-    "count": 35,
+    "count": 36,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "The Institut d'Economia de Barcelona's work-in-progress (IWIP) seminars, workshops, colloquia and symposia."
@@ -69,7 +69,7 @@
     "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
     "count": 36,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "UAB Department of Applied Economics: departmental seminar, applied lunch seminar and job-market talks."
@@ -80,7 +80,7 @@
     "url": "https://sites.google.com/view/ubtecoseminars/home",
     "count": 39,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "Public calendars of the UB Economic Theory group, the UAB Department of Business and the Bellaterra Applied Working Group."
@@ -91,7 +91,7 @@
     "url": "https://crei.cat/conferences/",
     "count": 5,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "CREI Lectures in Macroeconomics and CREI conferences."
@@ -102,7 +102,7 @@
     "url": "https://sites.google.com/view/ubmacro",
     "count": 2,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "The annual Xavier Raurich UB Macro Workshop."
@@ -125,7 +125,7 @@
     "url": "https://www.uab.cat/en/economics-economic-history/uhe/research/seminars",
     "count": 4,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "UAB Economic History Unit research seminars."
@@ -136,7 +136,7 @@
     "url": "https://www.upf.edu/web/statistics-group/seminars",
     "count": 9,
     "ok": true,
-    "last_ok": "2026-12-15T00:02+01:00",
+    "last_ok": "2026-12-16T02:25+01:00",
     "error": "",
     "extra": null,
     "about": "UPF Statistics, Probability and Machine Learning group seminars."
@@ -7511,6 +7511,27 @@
   {
    "inst": "UB",
    "host": "Institut d'Economia de Barcelona (IEB)",
+   "series": "Jornada final 25º Aniversario IEB",
+   "kind": "conference",
+   "field": "Applied & policy",
+   "internal": false,
+   "canceled": false,
+   "start": "2027-01-22T10:00:00+01:00",
+   "end": "2027-01-22T14:00:00+01:00",
+   "all_day": false,
+   "talks": [],
+   "location": "Aula Magna - Edifici Històric UB (Gran Via de les Corts Catalanes, 585)",
+   "campus": "",
+   "notes": [],
+   "mode": "",
+   "no_titles": false,
+   "url": "https://ieb.ub.edu/en/events/jornada-final-25o-aniversario-ieb/",
+   "source": "IEB events",
+   "id": 268
+  },
+  {
+   "inst": "UB",
+   "host": "Institut d'Economia de Barcelona (IEB)",
    "series": "Workshop on Consumption Amenities and Retail in Cities",
    "kind": "workshop",
    "field": "Applied & policy",
@@ -7527,7 +7548,7 @@
    "no_titles": false,
    "url": "https://ieb.ub.edu/en/events/call-for-papers-workshop-on-consumption-amenities-and-retail-in-cities/",
    "source": "IEB events",
-   "id": 268
+   "id": 269
   },
   {
    "inst": "UB",
@@ -7553,7 +7574,7 @@
    "mode": "In Person",
    "url": "https://www.ub.edu/school-economics/activity/workshop-on-consumption-amenities-and-retail-in-cities/",
    "source": "UB School of Economics activities",
-   "id": 269,
+   "id": 270,
    "campus": "Diagonal campus"
   },
   {
@@ -7575,7 +7596,7 @@
    "no_titles": false,
    "url": "https://ieb.ub.edu/en/events/iv-seminar-phd-students-on-energy-and-environment/",
    "source": "IEB events",
-   "id": 270
+   "id": 271
   },
   {
    "inst": "UB",
@@ -7596,7 +7617,7 @@
    "no_titles": false,
    "url": "https://ieb.ub.edu/en/events/xv-international-academic-symposium-energy-transition-decarbonization-and-policies/",
    "source": "IEB events",
-   "id": 271
+   "id": 272
   },
   {
    "inst": "UAB",
@@ -7623,7 +7644,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 272
+   "id": 273
   },
   {
    "inst": "UPF",
@@ -7652,7 +7673,7 @@
    "mode": "",
    "url": "https://www.upf.edu/web/statistics-group/seminars/-/asset_publisher/MxSNARnfQdA2/content/4-feb-gherardo-varando-universitat-de-valencia-tba/maximized",
    "source": "UPF Statistics seminars",
-   "id": 273
+   "id": 274
   },
   {
    "inst": "UAB",
@@ -7679,7 +7700,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 274
+   "id": 275
   },
   {
    "inst": "UPF",
@@ -7705,7 +7726,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 275,
+   "id": 276,
    "campus": "Ciutadella campus"
   },
   {
@@ -7733,7 +7754,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 276
+   "id": 277
   },
   {
    "inst": "UAB",
@@ -7760,7 +7781,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 277
+   "id": 278
   },
   {
    "url": "https://sites.google.com/view/ubtecoseminars/home",
@@ -7788,7 +7809,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 278
+   "id": 279
   },
   {
    "inst": "UAB",
@@ -7815,7 +7836,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 279
+   "id": 280
   },
   {
    "inst": "UAB",
@@ -7842,7 +7863,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 280
+   "id": 281
   },
   {
    "inst": "UPF",
@@ -7868,7 +7889,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 281,
+   "id": 282,
    "campus": "Ciutadella campus"
   },
   {
@@ -7895,7 +7916,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15650-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 282,
+   "id": 283,
    "campus": "Bellaterra campus"
   },
   {
@@ -7922,7 +7943,7 @@
    "mode": "",
    "url": "https://blog.iese.edu/financeseminars/seminars/",
    "source": "IESE Research Seminars",
-   "id": 283,
+   "id": 284,
    "campus": "Pedralbes campus"
   },
   {
@@ -7949,7 +7970,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15794-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 284,
+   "id": 285,
    "campus": "Ciutadella campus"
   },
   {
@@ -7977,7 +7998,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 285
+   "id": 286
   },
   {
    "inst": "UAB",
@@ -8003,7 +8024,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15900-bellaterra-applied-working-group",
    "source": "BSE events calendar",
-   "id": 286,
+   "id": 287,
    "campus": "Bellaterra campus"
   },
   {
@@ -8030,7 +8051,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 287,
+   "id": 288,
    "campus": "Ciutadella campus"
   },
   {
@@ -8057,7 +8078,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15653-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 288,
+   "id": 289,
    "campus": "Bellaterra campus"
   },
   {
@@ -8084,7 +8105,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15795-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 289,
+   "id": 290,
    "campus": "Ciutadella campus"
   },
   {
@@ -8112,7 +8133,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 290
+   "id": 291
   },
   {
    "inst": "UAB",
@@ -8138,7 +8159,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15806-microlab-duarte-goncalves",
    "source": "BSE events calendar",
-   "id": 291,
+   "id": 292,
    "campus": "Bellaterra campus"
   },
   {
@@ -8166,7 +8187,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 292
+   "id": 293
   },
   {
    "inst": "UPF",
@@ -8192,7 +8213,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 293,
+   "id": 294,
    "campus": "Ciutadella campus"
   },
   {
@@ -8221,7 +8242,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 294
+   "id": 295
   },
   {
    "inst": "UPF",
@@ -8247,7 +8268,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15736-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 295,
+   "id": 296,
    "campus": "Ciutadella campus"
   },
   {
@@ -8274,7 +8295,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15796-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 296,
+   "id": 297,
    "campus": "Ciutadella campus"
   },
   {
@@ -8304,7 +8325,7 @@
    "mode": "",
    "url": "https://www.upf.edu/web/statistics-group/seminars",
    "source": "UPF Statistics seminars",
-   "id": 297
+   "id": 298
   },
   {
    "inst": "UAB",
@@ -8330,7 +8351,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15761-microlab-ata-atay",
    "source": "BSE events calendar",
-   "id": 298,
+   "id": 299,
    "campus": "Bellaterra campus"
   },
   {
@@ -8358,7 +8379,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 299
+   "id": 300
   },
   {
    "inst": "UAB",
@@ -8384,7 +8405,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15899-bellaterra-applied-working-group",
    "source": "BSE events calendar",
-   "id": 300,
+   "id": 301,
    "campus": "Bellaterra campus"
   },
   {
@@ -8406,7 +8427,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15865-energy-economics-workshop",
    "source": "BSE events calendar",
-   "id": 301,
+   "id": 302,
    "campus": ""
   },
   {
@@ -8433,7 +8454,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15654-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 302,
+   "id": 303,
    "campus": "Bellaterra campus"
   },
   {
@@ -8455,7 +8476,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15865-energy-economics-workshop",
    "source": "BSE events calendar",
-   "id": 303,
+   "id": 304,
    "campus": ""
   },
   {
@@ -8484,7 +8505,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 304
+   "id": 305
   },
   {
    "inst": "BSE",
@@ -8506,7 +8527,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15854-bellaterra-growth-workshop",
    "source": "BSE events calendar",
-   "id": 305,
+   "id": 306,
    "campus": ""
   },
   {
@@ -8533,7 +8554,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15901-bellaterra-applied-working-group",
    "source": "BSE events calendar",
-   "id": 306,
+   "id": 307,
    "campus": "Bellaterra campus"
   },
   {
@@ -8560,7 +8581,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 307,
+   "id": 308,
    "campus": "Ciutadella campus"
   },
   {
@@ -8587,7 +8608,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15656-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 308,
+   "id": 309,
    "campus": "Bellaterra campus"
   },
   {
@@ -8616,7 +8637,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 309
+   "id": 310
   },
   {
    "inst": "UPF",
@@ -8644,7 +8665,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15850-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 310,
+   "id": 311,
    "campus": "Ciutadella campus"
   },
   {
@@ -8671,7 +8692,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15797-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 311,
+   "id": 312,
    "campus": "Ciutadella campus"
   },
   {
@@ -8699,7 +8720,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 312
+   "id": 313
   },
   {
    "inst": "UB",
@@ -8718,9 +8739,9 @@
    "notes": [],
    "mode": "",
    "no_titles": false,
-   "url": "https://ieb.ub.edu/en/events/workshop-on-family-policies-and-gender-equality/",
+   "url": "https://ieb.ub.edu/?p=433727",
    "source": "IEB events",
-   "id": 313
+   "id": 314
   },
   {
    "inst": "UB",
@@ -8746,7 +8767,7 @@
    "mode": "In Person",
    "url": "https://www.ub.edu/school-economics/activity/workshop-on-family-policies-and-gender-equality/",
    "source": "UB School of Economics activities",
-   "id": 314,
+   "id": 315,
    "campus": "Diagonal campus"
   },
   {
@@ -8774,7 +8795,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 315
+   "id": 316
   },
   {
    "url": "https://uabufae.eu/seminars/applied-seminars",
@@ -8802,7 +8823,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 316
+   "id": 317
   },
   {
    "inst": "UPF",
@@ -8828,7 +8849,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 317,
+   "id": 318,
    "campus": "Ciutadella campus"
   },
   {
@@ -8857,7 +8878,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 318
+   "id": 319
   },
   {
    "inst": "UPF",
@@ -8883,7 +8904,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15752-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 319,
+   "id": 320,
    "campus": "Ciutadella campus"
   },
   {
@@ -8910,7 +8931,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15798-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 320,
+   "id": 321,
    "campus": "Ciutadella campus"
   },
   {
@@ -8938,7 +8959,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 321
+   "id": 322
   },
   {
    "inst": "UPF",
@@ -8964,7 +8985,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 322,
+   "id": 323,
    "campus": "Ciutadella campus"
   },
   {
@@ -8991,7 +9012,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15657-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 323,
+   "id": 324,
    "campus": "Bellaterra campus"
   },
   {
@@ -9020,7 +9041,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 324
+   "id": 325
   },
   {
    "inst": "UPF",
@@ -9046,7 +9067,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15801-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 325,
+   "id": 326,
    "campus": "Ciutadella campus"
   },
   {
@@ -9074,7 +9095,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 326
+   "id": 327
   },
   {
    "inst": "UAB",
@@ -9101,7 +9122,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 327
+   "id": 328
   },
   {
    "inst": "UPF",
@@ -9127,7 +9148,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 328,
+   "id": 329,
    "campus": "Ciutadella campus"
   },
   {
@@ -9154,7 +9175,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15655-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 329,
+   "id": 330,
    "campus": "Bellaterra campus"
   },
   {
@@ -9183,7 +9204,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 330
+   "id": 331
   },
   {
    "inst": "UPF",
@@ -9209,7 +9230,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15753-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 331,
+   "id": 332,
    "campus": "Ciutadella campus"
   },
   {
@@ -9236,7 +9257,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15802-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 332,
+   "id": 333,
    "campus": "Ciutadella campus"
   },
   {
@@ -9265,7 +9286,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15866-51st-bse-lecture",
    "source": "BSE events calendar",
-   "id": 333,
+   "id": 334,
    "campus": ""
   },
   {
@@ -9293,7 +9314,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 334
+   "id": 335
   },
   {
    "url": "https://uabufae.eu/seminars/applied-seminars",
@@ -9316,7 +9337,7 @@
    ],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 335
+   "id": 336
   },
   {
    "inst": "UPF",
@@ -9342,7 +9363,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 336,
+   "id": 337,
    "campus": "Ciutadella campus"
   },
   {
@@ -9371,7 +9392,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 337
+   "id": 338
   },
   {
    "inst": "UPF",
@@ -9397,7 +9418,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15803-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 338,
+   "id": 339,
    "campus": "Ciutadella campus"
   },
   {
@@ -9425,7 +9446,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 339
+   "id": 340
   },
   {
    "inst": "UPF",
@@ -9453,7 +9474,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15851-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 340,
+   "id": 341,
    "campus": "Ciutadella campus"
   },
   {
@@ -9481,7 +9502,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 341
+   "id": 342
   },
   {
    "inst": "UPF",
@@ -9507,7 +9528,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 342,
+   "id": 343,
    "campus": "Ciutadella campus"
   },
   {
@@ -9534,7 +9555,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15658-bellaterra-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 343,
+   "id": 344,
    "campus": "Bellaterra campus"
   },
   {
@@ -9561,7 +9582,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15754-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 344,
+   "id": 345,
    "campus": "Ciutadella campus"
   },
   {
@@ -9591,7 +9612,7 @@
    "mode": "",
    "url": "https://www.upf.edu/web/statistics-group/seminars",
    "source": "UPF Statistics seminars",
-   "id": 345
+   "id": 346
   },
   {
    "inst": "UAB",
@@ -9618,7 +9639,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 346
+   "id": 347
   },
   {
    "url": "https://sites.google.com/view/ubtecoseminars/home",
@@ -9646,7 +9667,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 347
+   "id": 348
   },
   {
    "inst": "UPF",
@@ -9672,7 +9693,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15755-upf-finance-seminar",
    "source": "BSE events calendar",
-   "id": 348,
+   "id": 349,
    "campus": "Ciutadella campus"
   },
   {
@@ -9699,7 +9720,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15804-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 349,
+   "id": 350,
    "campus": "Ciutadella campus"
   },
   {
@@ -9727,7 +9748,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 350
+   "id": 351
   },
   {
    "inst": "UAB",
@@ -9754,7 +9775,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/seminarisdepartament",
    "source": "UAB Applied Economics seminars",
-   "id": 351
+   "id": 352
   },
   {
    "inst": "UPF",
@@ -9780,7 +9801,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 352,
+   "id": 353,
    "campus": "Ciutadella campus"
   },
   {
@@ -9809,7 +9830,7 @@
    "notes": [],
    "mode": "",
    "source": "Google Calendar feeds",
-   "id": 353
+   "id": 354
   },
   {
    "inst": "UPF",
@@ -9835,7 +9856,7 @@
    "mode": "",
    "url": "https://events.bse.eu/event/15805-upf-applied-economics-seminar",
    "source": "BSE events calendar",
-   "id": 354,
+   "id": 355,
    "campus": "Ciutadella campus"
   },
   {
@@ -9862,7 +9883,7 @@
    "mode": "",
    "url": "https://crei.cat/seminars/crei-upf-seminar/",
    "source": "BSE events calendar",
-   "id": 355,
+   "id": 356,
    "campus": "Ciutadella campus"
   },
   {
@@ -9889,7 +9910,7 @@
    "mode": "",
    "url": "https://blog.iese.edu/financeseminars/seminars/",
    "source": "IESE Research Seminars",
-   "id": 356,
+   "id": 357,
    "campus": "Pedralbes campus"
   },
   {
@@ -9917,7 +9938,7 @@
    "mode": "",
    "url": "https://www.uab.cat/ca/economia-aplicada/appliedlunchca",
    "source": "UAB Applied Economics seminars",
-   "id": 357
+   "id": 358
   },
   {
    "inst": "UB",
@@ -9938,7 +9959,7 @@
    "no_titles": false,
    "url": "https://ieb.ub.edu/?p=434145",
    "source": "IEB events",
-   "id": 358
+   "id": 359
   }
  ]
 }
